@@ -534,12 +534,13 @@ export default function ValentineGame() {
             transition={{ delay: 0.8 }}
             className="mt-4 text-center"
           >
-            <span className="text-white text-sm bg-white bg-opacity-20 backdrop-blur-sm rounded-full px-5 py-2 inline-block">
+            <span className="text-zinc-500 text-sm bg-white bg-opacity-20 backdrop-blur-sm rounded-full px-5 py-2 inline-block">
               💡 Each answer brings us closer! ✨
             </span>
           </motion.div>
         )}
       </div>
+        <h2 className='text-xs absolute bottom-0 left-0'>Made By : Ritesh with ❤️</h2>
     </div>
   );
 }
